@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Listings</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+        header {
+            background: #0a74da;
+            padding: 25px;
+            text-align: center;
+            color: white;
+        }
+        nav {
+            background: #085bb0;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        section {
+            padding: 40px;
+        }
+        h2 {
+            color: #0a74da;
+        }
+        .package, .tips, .booking-form {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid #0a74da;
+            border-radius: 5px;
+        }
+        button {
+            background: #0a74da;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background: #064b87;
+        }
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+        }
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 3px solid #0a74da;
+        }
+    </style>
+</head>
+<body>
+
+    <title>Real Estate Listings</title>
+</head>
+<body>
+
+<!-- Header -->
+<h1>DreamHomes Real Estate</h1>
+<p>Find your perfect property below.</p>
+
+<!-- Search Filters -->
+<h2>Search Filters</h2>
+<form>
+    <label>Location:</label>
+    <select>
+        <option>Any</option>
+        <option>New York</option>
+        <option>Los Angeles</option>
+        <option>Miami</option>
+    </select>
+    <br><br>
+
+    <label>Property Type:</label>
+    <select>
+        <option>Any</option>
+        <option>House</option>
+        <option>Apartment</option>
+        <option>Condo</option>
+    </select>
+    <br><br>
+
+    <label>Max Price:</label>
+    <select>
+        <option>Any</option>
+        <option>Up to $300,000</option>
+        <option>Up to $600,000</option>
+        <option>Up to $1,000,000</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Search</button>
+</form>
+
+<hr>
+
+<!-- Property Listings -->
+<h2>Available Properties</h2>
+
+<!-- Property 1 -->
+<h3>Modern Apartment in NEW DELHI</h3>
+<img src="https://th.bing.com/th/id/OIP.Hmnk47fF2GTLG-U2dzx6zAHaJq?w=97&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" width="350" alt="Modern Apartment in NEW DELHI">
+<p>
+    <b>Price:</b> $600,000<br>
+    <b>Bedrooms:</b> 2 &nbsp;&nbsp; <b>Bathrooms:</b> 2<br>
+    <b>Location:</b> New DELHI
+</p>
+<a href="#inquiry">Inquire</a>
+<hr>
+
+<!-- Property 2 -->
+<h3>Luxury House in MUMBAI</h3>
+<img src="https://th.bing.com/th/id/OIP.XQ9-lhWCgDA_CyLSE8muMgHaDt?w=306&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" width="350" alt="Luxury House in MUMBAI">
+<p>
+    <b>Price:</b> $900,000<br>
+    <b>Bedrooms:</b> 4 &nbsp;&nbsp; <b>Bathrooms:</b> 3<br>
+    <b>Location:</b> MUMBAI
+</p>
+<a href="#inquiry">Inquire</a>
+<hr>
+
+<!-- Property 3 -->
+<h3>Beachfront Condo in GOA</h3>
+<img src="https://th.bing.com/th/id/OIP.FsTOUjiyNYpDTO9VUEklFQHaEK?w=296&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"width="350" alt="Beachfront Condo in GOA"
+    <b>Price:</b> $450,000<br>
+    <b>Bedrooms:</b> 3 &nbsp;&nbsp; <b>Bathrooms:</b> 2<br>
+    <b>Location:</b> GOA
+</p>
+<a href="#inquiry">Inquire</a>
+<hr>
+
+<!-- Inquiry Form -->
+<h2 id="inquiry">Property Inquiry Form</h2>
+
+<form>
+    <label>Your Name:</label><br>
+    <input type="text" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" required><br><br>
+
+    <label>Property Interested In:</label><br>
+    <input type="text" required><br><br>
+
+    <label>Message:</label><br>
+    <textarea rows="5" cols="40">I am interested in this property.</textarea><br><br>
+
+    <button type="submit">Send Inquiry</button>
+</form>
+
+</body>
+</html>
